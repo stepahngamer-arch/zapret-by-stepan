@@ -1,0 +1,24 @@
+[package]
+name = "zapret_launcher"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"
+egui = "0.27"
+winreg = "0.52"
+tray-icon = "0.15"
+single-instance = "0.3"
+windows = { version = "0.54", features = [
+    "Win32_Foundation",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_Networking_WinInet",
+] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
