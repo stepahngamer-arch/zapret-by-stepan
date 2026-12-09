@@ -1,5 +1,5 @@
 # ⚡ My Zapret & Proxy Launcher (Rust Edition)
-
+<img width="450" height="850" alt="image" src="https://github.com/user-attachments/assets/9c177883-6a4c-420b-8977-34580fb6bf46" />
 Удобный, быстрый и легкий графический интерфейс для управления Zapret, системным прокси и TgWsProxy в одном окне. Полностью переписан на языке Rust.
 
 ## 📥 Скачать
